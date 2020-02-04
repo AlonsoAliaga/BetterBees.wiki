@@ -24,7 +24,7 @@
 * **Supports GriefPrevention.**
   * Prevents players steal honey from hives in others' claims.
   * Prevents bees from being damaged inside claims if a player is not attacking them directly.
-   * Prevents damage from plugins like [CrazyEnchantments](https://www.spigotmc.org/resources/16470/).
+    * Prevents damage from plugins like [CrazyEnchantments](https://www.spigotmc.org/resources/16470/).
 * **Reload command.** ![New feature](https://img.shields.io/badge/-NEW!%20v0.2--BETA-red)
   * Reload messages and some checks.
 * **Update checker.** ![New feature](https://img.shields.io/badge/-NEW!%20v0.2--BETA-red)
