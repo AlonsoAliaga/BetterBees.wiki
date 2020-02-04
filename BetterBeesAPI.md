@@ -10,11 +10,17 @@ BetterBessAPI can be used to make some checks easily.
 + Returns the amount of bees inside the item (If not a hive returns 0).
 ### `int getHoneyLevelAmount(@Nonnull ItemStack itemStack)`
 + Returns the honey level inside the item (If not a hive returns 0).
-### `Location getHiveLocation(@Nonnull Entity entity)`
+### `@Nullable` `Location getHiveLocation(@Nonnull Entity entity)`
 + Returns the location of the hive of the entity (If not a bee or not hive selected, returns null).
-### `Location getFlowerLocation(@Nonnull Entity entity)`
+### `@Nullable` `Location getFlowerLocation(@Nonnull Entity entity)`
 + Returns the location of the flower of the entity (If not a bee or not flower selected, returns null).
-### `Location getHiveLocation(@Nonnull Bee bee)`
+### `@Nullable` `Location getHiveLocation(@Nonnull Bee bee)`
 + Returns the location of the hive of the entity (If not hive selected, returns null).
-### `Location getFlowerLocation(@Nonnull Bee bee)`
+### `@Nullable` `Location getFlowerLocation(@Nonnull Bee bee)`
 + Returns the location of the flower of the entity (If not flower selected, returns null).
+### `@Nonnull` `String getRandomName()`
++ Get a random name from the list available in config.yml.
+### `@Nonnull` `String nameRandomly(@Nonnull Bee bee)`
++ Set a custom name random name for a bee entity.
+### `@Nonnull` `ItemStack setHiveLore(@Nonnull ItemStack itemStack)`
++ Set the default lore for hives to the current itemstack. If not a hive, returns the same item. This actually modifies the original item!
