@@ -33,6 +33,7 @@
   * If enabled configuration will be updated to latest version.
   * This might remove all comments in configuration.
 * **Auto-lore.** ![New feature](https://img.shields.io/badge/-NEW!%20v0.3--BETA-red)
+  * Disables itself when using 1.21.2+ as it's already in minecraft vanilla.
   * Add lore when crafting a hive!
   * Add lore when breaking a hive!
   * Lore tells you honey level and how many bees your hive has.
